@@ -1,0 +1,7 @@
+google-generativeai
+perplexity
+pandas
+numpy
+python-dotenv
+pygame
+opencv-python
