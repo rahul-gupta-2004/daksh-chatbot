@@ -1,3 +1,6 @@
 __pycache__/
 .env
 data/
+
+chatbot_env/
+setup_venv.txt

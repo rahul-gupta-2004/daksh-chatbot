@@ -1,6 +1,5 @@
 from dotenv import load_dotenv
 from google import genai
-from openai import OpenAI
 from groq import Groq
 import os
 
